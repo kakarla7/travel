@@ -1,0 +1,30 @@
+[
+    {
+      "name": "Fushimi Inari Taisha",
+      "lat": 34.9671,
+      "lon": 135.7727,
+      "area": "South",
+      "tags": ["shrine", "hike", "view", "photo"],
+      "duration_hours": 2.5,
+      "typical_time": "morning"
+    },
+    {
+      "name": "Kiyomizu-dera",
+      "lat": 34.994856,
+      "lon": 135.785046,
+      "area": "East",
+      "tags": ["temple", "view", "historic"],
+      "duration_hours": 2.0,
+      "typical_time": "morning"
+    },
+    {
+      "name": "Gion District",
+      "lat": 35.0037,
+      "lon": 135.7786,
+      "area": "East",
+      "tags": ["neighborhood", "walk", "food"],
+      "duration_hours": 2.0,
+      "typical_time": "evening"
+    }
+  ]
+  
